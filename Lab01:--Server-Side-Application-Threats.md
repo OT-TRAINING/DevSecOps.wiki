@@ -15,6 +15,6 @@ Patched Application - https://github.com/OT-TRAINING/DevSecOps/releases/download
 
 **SQL Injection Application**
 
-Application -
+Application - https://github.com/OT-TRAINING/DevSecOps/releases/download/v1.0/sql-app
 
-Patched Application -
+Patched Application - https://github.com/OT-TRAINING/DevSecOps/releases/download/v1.0/sql-app-patched
