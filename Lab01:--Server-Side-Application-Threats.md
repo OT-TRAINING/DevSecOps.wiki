@@ -3,6 +3,7 @@
 - On the provided server, download the provided application binary and run it as a service.
 - Try to list out the directory content if we are able to list it or not.
 - Setup nginx as webserver and customize the configuration to stop directory traversal.
+- Install MySQL on the same server for SQL-based applications.
 - Setup another SQL-based application and try to inject SQL query.
 - To remediate SQL injection-based application, deploy the patch version of it.
 
