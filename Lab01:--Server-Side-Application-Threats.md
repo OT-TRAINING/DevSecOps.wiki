@@ -8,10 +8,12 @@
 
 **Directory Traversal Application**
 
-Application -
-Patched Application -
+Application - https://github.com/OT-TRAINING/DevSecOps/releases/download/v1.0/directory-traversal
+
+Patched Application - https://github.com/OT-TRAINING/DevSecOps/releases/download/v1.0/directory-traversal-patched
 
 **SQL Injection Application**
 
 Application -
+
 Patched Application -
