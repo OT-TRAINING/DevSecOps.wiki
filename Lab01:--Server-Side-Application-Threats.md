@@ -7,9 +7,11 @@
 - To remediate SQL injection-based application, deploy the patch version of it.
 
 **Directory Traversal Application**
+
 Application -
 Patched Application -
 
 **SQL Injection Application**
+
 Application -
 Patched Application -
