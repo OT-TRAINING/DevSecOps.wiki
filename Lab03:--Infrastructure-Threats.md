@@ -93,3 +93,112 @@ Also by looking at details it looks like it also has a public IP.
 ![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/16.png)
 
 So now you should explore other checks as well.
+
+## Solution OS Auditing
+
+**Step1: Execute OS auditing on your server and analyze the report for the same.**
+
+```shell
+git clone https://github.com/trimstray/otseca.git
+cd otseca/ 
+```
+
+Install dependencies
+
+```shell
+sudo ./setup.sh install
+```
+
+Execute the script
+
+```shell
+sudo otseca --ignore-failed --tasks system,network --output /tmp/report
+```
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/18.png)
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/19.png)
+
+You can see the report on the console and it is saved to /tmp/report as well.
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/20.png)
+
+## Solution Database Auditing
+
+Chef InSpec is an open-source framework for testing and auditing your applications and infrastructure. Chef InSpec works by comparing the actual state of your system with the desired state that you express in easy-to-read and easy-to-write Chef InSpec code.
+
+**Step1: Install inspec of chef**
+
+```shell
+curl https://omnitruck.chef.io/install.sh | sudo bash -s -- -P inspec
+```
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/29.png)
+
+Let's clone the mysql-baseline repository
+
+```shell
+git clone https://github.com/opstree-security/mysql-baseline.git
+```
+
+Execute chef inspec, To execute chef inspec execute the following command:-
+
+```shell
+inspec exec mysql-baseline/ --input=mysqlUser=root mysqlPassword=password host=127.0.0.1 --reporter html2:mysql.html
+```
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/32.png)
+
+Our checks are executed and created an HTML report with the name mysql.html
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/33.png)
+
+Open the file in any web browser. In browser type absolute the location of the file
+
+like:- /home/opstree/mysql.html
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/34.png)
+
+We can get how many checks it executed. All statistics
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/36.png)
+
+It supports another format as well JSON. yaml, documentation, xml
+
+Example
+
+To get the report in yaml Execute
+
+```shell
+inspec exec mysql-baseline/ --input=mysqlUser=root mysqlPassword=password host=127.0.0.1 --reporter yaml:mysql.yaml
+```
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/37.png)
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/38.png)
+
+## Solution NMAP
+
+Execute Nmap from your local system and scan all the open ports for your given servers.
+Nmap allows you to scan your network and discover not only everything connected to it but also a wide variety of information about what's connected, what services each host is operating
+
+```shell
+sudo apt-get install nmap -y
+```
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/22.png)
+
+Now let's execute Nmap in our local machine
+
+```shell
+nmap 192.168.1.73
+```
+We can specify it to port scan only for specific port ranges.
+
+Like 0-2000
+
+```shell
+nmap -p 0-2000 192.168.1.73
+```
+
+![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab3/25.png)
