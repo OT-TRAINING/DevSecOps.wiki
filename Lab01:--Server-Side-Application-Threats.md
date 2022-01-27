@@ -92,6 +92,10 @@ Validate login of MySQL.
 mysql -h 127.0.0.1  -u root -p
 ```
 
+```shell
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+```
+
 ![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/19.png)
 
 **Step2: Create database and table inside MySQL based application**
