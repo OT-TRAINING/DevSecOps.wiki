@@ -99,4 +99,10 @@ Execute the scan
 dependency-check --project "spring3hibernate" --scan  spring3hibernate/ --format HTML
 ```
 
+**Execute it from your system not from the server provided** (For Linux and Powershell)
+
+```shell
+scp -i devsecops.pem ubuntu@<server_ip>:/home/ubuntu/dependency-check-report.html .
+```
+
 ![](https://github.com/PrashantKumar1291998/DevSecOps/wiki/images/lab4/18.png)
