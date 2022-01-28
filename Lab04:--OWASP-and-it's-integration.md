@@ -47,6 +47,10 @@ For Linux, it can be installed using brew.
 Install brew using script Second command add its path to the environment so you can execute it
 
 ```shell
+sudo passwd ubuntu
+```
+
+```shell
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 ```
